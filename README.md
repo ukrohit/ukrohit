@@ -1,5 +1,7 @@
 # Hi there 👋
 
+💼 **Java Technical Lead @ Wipro** &nbsp;|&nbsp; 🎓 **MCA**
+
 **Java Technical Lead** with **14+ years** of experience, building scalable, resilient, enterprise-grade software with Java, Spring Boot, Microservices and Event-Driven Architecture.
 
 I turn complex business requirements into secure, high-performance and maintainable systems, with a focus on system design, API architecture, distributed systems and cloud-native development.
@@ -8,10 +10,10 @@ I turn complex business requirements into secure, high-performance and maintaina
 
 | Area | Skills |
 |---|---|
-| Backend | Java, Spring Boot, Spring Framework, REST APIs, Reactive Programming |
+| Backend | Java, Spring Boot, Spring WebFlux, Spring Framework, REST APIs, Reactive Programming |
 | Architecture | Microservices, Event-Driven Architecture, Distributed Systems, Design Patterns |
 | Messaging | Apache Kafka, asynchronous systems |
-| Cloud & DevOps | AWS, Kubernetes, Docker, CI/CD, Azure DevOps |
+| Cloud & DevOps | AWS Services, Kubernetes, Docker, CI/CD, Azure DevOps |
 | Databases | MongoDB, MySQL, design, optimization and scalability |
 | Observability | Logging, monitoring, distributed tracing, performance |
 | AI-assisted development | Claude, GitHub Copilot |
