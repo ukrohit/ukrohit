@@ -29,6 +29,18 @@ A marketplace connecting workers, employers and jobs:
 [Web](https://github.com/ukrohit/kaamsetu-web) ·
 [Mobile](https://github.com/ukrohit/kaamsetu_flutter) (Flutter)
 
+## 💼 Experience
+
+| Role | Company | Period | Location | Highlights |
+|---|---|---|---|---|
+| Java Technical Lead | **Wipro** | Jan 2025 – Present | Bengaluru | Technical project leadership, Java development |
+| Java Technical Lead | **Accion Labs** | Jun 2024 – Jan 2025 | Bengaluru | Test-driven development, event-driven programming |
+| Java Tech Lead | **Minebrat** | Nov 2019 – Jun 2024 | Bengaluru | AWS, AWS CloudFormation |
+| Java Developer | **Dev Digital** | Jul 2017 – Oct 2019 | Vadodara | Core Java, Linux |
+| Java Developer | **Cnet-infotech** | Mar 2016 – Jul 2017 | Bhopal | Core Java, Spring MVC |
+| Project Associate | **IISER Bhopal** | Mar 2014 – Mar 2016 | Bhopal | Core Java |
+| Web Developer (J2EE) | **OSMO IT Solution Pvt Ltd** | Jul 2012 – Mar 2014 | Bhopal | Core Java |
+
 ## 📜 Certifications & training
 
 Course completion certificates.
