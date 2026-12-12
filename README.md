@@ -1,6 +1,6 @@
 # Hi there 👋
 
-**Java Technical Lead** building scalable, resilient, enterprise-grade software with Java, Spring Boot, Microservices and Event-Driven Architecture.
+**Java Technical Lead** with **14+ years** of experience, building scalable, resilient, enterprise-grade software with Java, Spring Boot, Microservices and Event-Driven Architecture.
 
 I turn complex business requirements into secure, high-performance and maintainable systems, with a focus on system design, API architecture, distributed systems and cloud-native development.
 
